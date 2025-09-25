@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Planning Tool - Redirecting...</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            max-width: 500px;
+        }
+        h1 {
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+        p {
+            margin: 20px 0;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+        .button:hover {
+            transform: scale(1.05);
+        }
+        .troubleshooting {
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            text-align: left;
+        }
+        .troubleshooting h3 {
+            margin-top: 0;
+        }
+        .troubleshooting li {
+            margin: 10px 0;
+        }
+        .loading {
+            font-size: 24px;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Investment Planning Tool</h1>
+        <p class="loading">Attempting to redirect...</p>
+        <p>If you're not redirected automatically, click below:</p>
+        
+        <a href="https://script.google.com/macros/s/AKfycbwPNkcEebvkUbJz1jv24ERMC_rJDcmawWbMemIvDf2Ynd0xg7u_1VgcfuWC2bIMC_ZD/exec" 
+           class="button" 
+           target="_blank">
+            Open Investment Tool
+        </a>
+        
+        <div class="troubleshooting">
+            <h3>⚠️ Having trouble accessing the tool?</h3>
+            <ul>
+                <li><strong>On a work/school computer?</strong> The network may be blocking Google Apps Script. Try using your phone or personal computer.</li>
+                <li><strong>Getting "Unable to open"?</strong> Try opening in incognito/private mode</li>
+                <li><strong>Still blocked?</strong> Disable ad blockers and privacy extensions temporarily</li>
+                <li><strong>Alternative:</strong> Copy this link and paste in a new tab:<br>
+                    <code style="font-size: 10px; word-break: break-all;">https://script.google.com/macros/s/AKfycbwPNkcEebvkUbJz1jv24ERMC_rJDcmawWbMemIvDf2Ynd0xg7u_1VgcfuWC2bIMC_ZD/exec</code>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Try multiple redirect methods
+        const targetUrl = 'https://script.google.com/macros/s/AKfycbwPNkcEebvkUbJz1jv24ERMC_rJDcmawWbMemIvDf2Ynd0xg7u_1VgcfuWC2bIMC_ZD/exec';
+        
+        // Method 1: window.location.replace (won't create history entry)
+        setTimeout(() => {
+            try {
+                window.location.replace(targetUrl);
+            } catch(e) {
+                console.log('Replace redirect failed:', e);
+            }
+        }, 1500);
+        
+        // Method 2: window.location.href (fallback)
+        setTimeout(() => {
+            try {
+                window.location.href = targetUrl;
+            } catch(e) {
+                console.log('Href redirect failed:', e);
+            }
+        }, 3000);
+        
+        // Method 3: Meta refresh (backup)
+        const meta = document.createElement('meta');
+        meta.httpEquiv = 'refresh';
+        meta.content = '5;url=' + targetUrl;
+        document.head.appendChild(meta);
+    </script>
+</body>
+</html>
